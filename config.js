@@ -12,6 +12,7 @@ window.SITE_CONFIG = {
   // Paste your specific YouTube video link below (watch, youtu.be, or shorts URL).
   // When set, clicking the thumbnail plays the video inline.
   // If left empty, clicking the thumbnail opens your YouTube channel.
+  youtubeVideoUrl: "",
   youtubeVideoUrl: "https://youtu.be/dSU7FrUN3uk",
 
   // Download bundle details
