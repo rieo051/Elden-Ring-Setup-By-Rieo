@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
 
   // Download bundle details
   fileName: "RIEO_EldenRing_SaveBundle.zip",
-  fileSize: "~7.8 MB",
+  fileSize: "4.91 MB",
   fileVersion: "v1.0 • Early Save",
   downloadUrl: "./downloads/RIEO_EldenRing_SaveBundle.zip",
 };
